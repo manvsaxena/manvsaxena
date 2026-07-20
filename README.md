@@ -111,8 +111,29 @@ I enjoy transforming ideas into impactful solutions using **Java, Python, React,
 
 ---
 
-📊 GitHub Analytics
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00F7FF&icon_color=8A2BE2&text_color=c9d1d9" width="49%"/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true&background=0d1117&ring=00F7FF&fire=8A2BE2&currStreakLabel=00F7FF" width="49%"/> </p> <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00F7FF&text_color=c9d1d9&langs_count=8" width="45%"/> <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=3&row=2" width="52%"/> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=react-dark&bg_color=0d1117&color=00F7FF&line=8A2BE2&point=ffffff&hide_border=true&area=true" width="97%"/> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/> <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=FOLLOWERS&style=for-the-badge&color=00F7FF&labelColor=0d1117" alt="Followers"/> </p>
+
+# 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=manvsaxena&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00F7FF&icon_color=8A2BE2&text_color=c9d1d9" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=manvsaxena&theme=radical&hide_border=true&background=0d1117&ring=00F7FF&fire=8A2BE2&currStreakLabel=00F7FF" />
+</p>
+
+<p align="center">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manvsaxena&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00F7FF&text_color=c9d1d9&langs_count=8" />
+  <img width="52%" src="https://github-profile-trophy.vercel.app/?username=manvsaxena&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=3&row=2" />
+</p>
+
+<p align="center">
+  <img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=manvsaxena&theme=react-dark&bg_color=0d1117&color=00F7FF&line=8A2BE2&point=ffffff&hide_border=true&area=true" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=manvsaxena&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/manvsaxena?label=FOLLOWERS&style=for-the-badge&color=00F7FF&labelColor=0d1117" />
+  <img src="https://img.shields.io/github/stars/manvsaxena?affiliations=OWNER&style=for-the-badge&color=FFD700&labelColor=0d1117&label=TOTAL+STARS" />
+</p>
+
 
 ---
 
