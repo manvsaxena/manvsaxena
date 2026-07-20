@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/manvsaxena/manvsaxena/blob/main/e859cb9ede570cd41bd3c07f0ad431f4_t3.gif" width="450">
+<img src="https://github.com/manvsaxena/manvsaxena/blob/main/e859cb9ede570cd41bd3c07f0ad431f4_t3.gif" width="850">
 
 # Hi, I'm Manav Saxena 👋
 
