@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif](https://user-images.githubusercontent.com/74038190/212750680-266fa8aa-39f1-4e8b-8873-7181dbaf3d7c.gif" width="450">
+<img src="https://v1.pinimg.com/videos/iht/hls/1c/1f/57/1c1f57fa0f2b1d80953b32d8093824cb.m3u8" width="450">
 
 # Hi, I'm Manav Saxena 👋
 
