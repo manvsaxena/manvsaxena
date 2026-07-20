@@ -45,11 +45,43 @@ I enjoy transforming ideas into impactful solutions using **Java, Python, React,
 
 ---
 
-# 💼 Work Experience
+<table width="100%">
+<tr>
+<td>
 
-### 💻 Software Development Intern **TalentFarm.ai** 📍 Hyderabad, Telangana, India *(On-site)* 🗓️ **Dec 2024 – Jan 2025** - Contributed to software development projects using modern web technologies. - Collaborated with cross-functional teams to develop and improve application features. - Gained hands-on experience in frontend development, backend integration, and software engineering best practices. - Strengthened skills in problem-solving, debugging, version control, and collaborative development. **Tech Stack:** HTML • CSS • JavaScript • Java • Git • GitHub --- 
+### 💻 Software Development Intern
+**TalentFarm.ai**  ·  📍 Hyderabad, Telangana, India *(On-site)*  ·  🗓️ Dec 2024 – Jan 2025
 
-### 🎓 Campus Ambassador Intern **MyCaptain** 📍 Chennai, Tamil Nadu, India *(Remote)* 🗓️ **Sep 2024 – Oct 2024** - Represented MyCaptain as a Campus Ambassador by promoting learning programs and career initiatives. - Organized campus outreach activities and engaged with students through digital campaigns. - Built strong communication, leadership, networking, and community management skills. - Assisted in increasing student participation through social media and referral initiatives. **Skills:** Communication • Leadership • Marketing • HTML • Java • Team Collaboration 
+- Contributed to software development projects using modern web technologies
+- Collaborated with cross-functional teams to develop and improve application features
+- Gained hands-on experience in frontend development, backend integration, and software engineering best practices
+- Strengthened skills in problem-solving, debugging, version control, and collaborative development
+
+`HTML` `CSS` `JavaScript` `Java` `Git` `GitHub`
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
+### 🎓 Campus Ambassador Intern
+**MyCaptain**  ·  📍 Chennai, Tamil Nadu, India *(Remote)*  ·  🗓️ Sep 2024 – Oct 2024
+
+- Represented MyCaptain as a Campus Ambassador, promoting learning programs and career initiatives
+- Organized campus outreach activities and engaged with students through digital campaigns
+- Built strong communication, leadership, networking, and community management skills
+- Assisted in increasing student participation through social media and referral initiatives
+
+`Communication` `Leadership` `Marketing` `HTML` `Java` `Team Collaboration`
+
+</td>
+</tr>
+</table>
+
+---
 
 ---
 
