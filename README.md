@@ -1,67 +1,183 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+%5BYour+Name%5D;Python+%7C+Data+%7C+AI+Enthusiast;Turning+Data+into+Decisions" alt="Typing SVG" />
-</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="450">
+<img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif](https://user-images.githubusercontent.com/74038190/212750680-266fa8aa-39f1-4e8b-8873-7181dbaf3d7c.gif" width="450">
+
+# Hi, I'm Manav Saxena 👋
+
+### 🚀 AI Engineer • Full-Stack Developer • Java & Python Enthusiast
+
+Building intelligent applications, modern web experiences, and AI-powered solutions that solve real-world problems.
+
+<p>
+
+<a href="https://www.linkedin.com/in/manav-saxena-74662b24a/">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/manvsaxena">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:manav14jn16@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 </p>
 
-<h3 align="center">🚀 About Me</h3>
+</div>
+
+---
+
+# 👨‍💻 About Me
+
+I'm **Manav Saxena**, a **Computer Science Engineer** passionate about building intelligent software, AI-powered applications, and scalable digital products.
+
+I enjoy transforming ideas into impactful solutions using **Java, Python, React, Flutter, and modern web technologies**. I'm continuously learning, solving challenging problems, and exploring the latest advancements in **Artificial Intelligence, Machine Learning, and Full-Stack Development**.
+
+## 🌟 Currently
+
+- 🤖 Building AI-powered applications
+- ☕ Practicing Java & Data Structures and Algorithms
+- 🌐 Developing modern React & Next.js websites
+- 📱 Creating cross-platform Flutter applications
+- 🧠 Learning Machine Learning, LLMs & Generative AI
+- 🚀 Exploring Cloud Computing & DevOps
+
+---
+
+# 💻 Tech Stack
+
+## Languages
 
 <p align="center">
-[I'm a Computer Science graduate passionate about AI, Machine Learning, and software development. I enjoy building intelligent applications, solving real-world problems with Java and Python, and continuously learning new technologies."]
+
+<img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white"/>
+
 </p>
 
+## Frontend
+
 <p align="center">
-  🔭 Currently working on: <b>[devorld]</b><br/>
-  🌱 Currently learning: <b>[Python/Tensorflow]</b><br/>
-  💬 Ask me about: <b>Python, Machine Learning, Data Analysis</b><br/>
-  📫 Reach me at: <b>[[manav14jn16@gmail.com]]</b>
+
+<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/TailwindCSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+
+</p>
+
+## Backend & Database
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+</p>
+
+## Tools
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
 </p>
 
 ---
 
-### 🛠️ Tech Stack
+# 🚀 Featured Projects
+
+| Project | Description |
+|----------|-------------|
+| 🌱 **Geo-AI Crop Recommendation** | AI-driven crop recommendation platform using Machine Learning, geospatial intelligence, and real-time environmental data. |
+| 👕 **MarksPoe** | Premium clothing brand focused on modern fashion with a clean and engaging e-commerce experience. |
+| 🎓 **EduConnect** | A smart educational platform that connects students, educators, and learning resources through an intuitive and collaborative digital experience. |
+| 💻 **DevWorld** | A modern developer platform built for programmers to collaborate, showcase projects, discover resources, and grow together as a community. |
+
+
+
+---
+
+# 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,pandas,numpy,jupyter,git,docker,linux" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=manvsaxena&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manvsaxena&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=manvsaxena&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 ---
 
-### 📊 GitHub Stats
+# 📊 GitHub Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
-</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" width="70%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=manvsaxena&theme=tokyo-night&hide_border=true"/>
+
 </p>
 
 ---
 
-### 🌐 Connect with Me
+# 🏆 GitHub Trophies
 
 <p align="center">
-  <a href="https://linkedin.com/in/manav-saxena-74662b24a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/manav14jn16" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
-  <a href="mailto:manav14jn16@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+
+<img src="https://github-profile-trophy.vercel.app/?username=manvsaxena&theme=tokyonight&no-frame=true&row=1&column=7"/>
+
 </p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00F7FF&style=flat-square" alt="Profile views"/>
-</p>
+# 🌐 Connect With Me
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=100&section=footer"/>
+
+<a href="https://github.com/manvsaxena">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/manav-saxena-74662b24a/">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:manav14jn16@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=manvsaxena&style=for-the-badge&color=000000"/>
+
 </p>
+
+---
+
+<div align="center">
+
+## ⚡ "Code. Learn. Build. Repeat."
+
+*Creating intelligent software that makes a difference.*
+
+⭐ **Thanks for visiting my profile! Feel free to explore my repositories and connect with me.**
+
+</div>
+```
