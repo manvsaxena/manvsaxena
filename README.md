@@ -45,6 +45,14 @@ I enjoy transforming ideas into impactful solutions using **Java, Python, React,
 
 ---
 
+# 💼 Work Experience
+
+### 💻 Software Development Intern **TalentFarm.ai** 📍 Hyderabad, Telangana, India *(On-site)* 🗓️ **Dec 2024 – Jan 2025** - Contributed to software development projects using modern web technologies. - Collaborated with cross-functional teams to develop and improve application features. - Gained hands-on experience in frontend development, backend integration, and software engineering best practices. - Strengthened skills in problem-solving, debugging, version control, and collaborative development. **Tech Stack:** HTML • CSS • JavaScript • Java • Git • GitHub --- 
+
+### 🎓 Campus Ambassador Intern **MyCaptain** 📍 Chennai, Tamil Nadu, India *(Remote)* 🗓️ **Sep 2024 – Oct 2024** - Represented MyCaptain as a Campus Ambassador by promoting learning programs and career initiatives. - Organized campus outreach activities and engaged with students through digital campaigns. - Built strong communication, leadership, networking, and community management skills. - Assisted in increasing student participation through social media and referral initiatives. **Skills:** Communication • Leadership • Marketing • HTML • Java • Team Collaboration 
+
+---
+
 # 💻 Tech Stack
 
 ## Languages
